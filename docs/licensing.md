@@ -1,5 +1,13 @@
-# Licensing — decision pending
+# Licensing — owner approval pending
 
-Proposed software license: Apache-2.0 (permissive, explicit patent grant). Proposed original hardware design license: CERN-OHL-P-2.0 (permissive), with CERN-OHL-S-2.0 as an alternative if reciprocal distribution is desired. Documentation licensing is also pending (candidate CC-BY-4.0).
+Master proposal (SF-MASTER-OS-002):
 
-These are recommendations only, not license grants. Before release, obtain owner approval, review third-party IP and PDK terms, add canonical license texts and assign SPDX identifiers by file or directory. Do not redistribute restricted PDKs or proprietary IP.
+| Scope | Candidate | Status |
+| --- | --- | --- |
+| Software and scripts | Apache-2.0 | Proposed |
+| Original hardware, circuits, schematics and layouts | CERN-OHL-P-2.0 | Proposed |
+| Documentation | CC-BY-4.0 | Proposed |
+| Visual identity | Separate policy | Pending |
+| Third-party components | Original applicable licenses | Preserve and review |
+
+No license grant has been made. Do not add operative license texts or SPDX license declarations to project-owned files until the owner approves the scope and terms. See [licensing preparation](../LICENSES/README.md). Review dependencies, PDK terms, IP ownership and redistribution permissions; do not redistribute restricted PDKs or proprietary IP.

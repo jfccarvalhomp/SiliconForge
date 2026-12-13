@@ -7,7 +7,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .coverage
-# Generated output
+# Generated output (keep source RTL, schematics and layouts tracked)
 /build/
 /dist/
 /runs/
@@ -15,3 +15,5 @@ __pycache__/
 # Local tools
 .DS_Store
 Thumbs.db
+# EDA-specific generated files: extend after architecture approval;
+# do not blanket-ignore design formats or PDK licensing metadata.
