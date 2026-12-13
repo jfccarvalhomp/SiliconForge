@@ -1,0 +1,19 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Generated output (keep source RTL, schematics and layouts tracked)
+/build/
+/dist/
+/runs/
+*.log
+# Local tools
+.DS_Store
+Thumbs.db
+# EDA-specific generated files: extend after architecture approval;
+# do not blanket-ignore design formats or PDK licensing metadata.
